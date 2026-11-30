@@ -8,6 +8,16 @@ export type Project = {
 	client: string;
 	codeUrl: string;
 	liveUrl: string;
+	credential?: {
+		username: {
+			label: string;
+			value: string;
+		};
+		password: {
+			label: string;
+			value: string;
+		};
+	};
 	description: string;
 	imageUrl: string;
 	problem: string;
@@ -33,6 +43,16 @@ const projects: Project[] = [
 		client: "Gatherloop Board Game Cafe",
 		codeUrl: "https://github.com/gatherloop/gatherloop-monorepo",
 		liveUrl: "https://gatherloop-pos-preview.vercel.app",
+		credential: {
+			username: {
+				label: "Username",
+				value: "demo",
+			},
+			password: {
+				label: "Password",
+				value: "demo123",
+			},
+		},
 		year: 2024,
 		description:
 			"A point of sale system designed to help staff manage product, sales, and expenses in a coffee shop",
@@ -120,6 +140,16 @@ const projects: Project[] = [
 		client: "Gatherloop Board Game Cafe",
 		codeUrl: "https://github.com/gatherloop/gatherloop-monorepo",
 		liveUrl: "https://gatherloop-pos-preview.vercel.app",
+		credential: {
+			username: {
+				label: "Username",
+				value: "demo",
+			},
+			password: {
+				label: "Password",
+				value: "demo123",
+			},
+		},
 		year: 2025,
 		description:
 			"A RFID-based ticketing system that track board game play time and calculates customer charges based on play duration",
@@ -175,6 +205,16 @@ const projects: Project[] = [
 		client: "Gatherloop Board Game Cafe",
 		codeUrl: "https://github.com/gatherloop/gatherloop-monorepo",
 		liveUrl: "https://gatherloop-pos-preview.vercel.app",
+		credential: {
+			username: {
+				label: "Username",
+				value: "demo",
+			},
+			password: {
+				label: "Password",
+				value: "demo123",
+			},
+		},
 		year: 2026,
 		description:
 			"A system to manage and track stock of raw material so coffee shop staff can know when and what to purchase",

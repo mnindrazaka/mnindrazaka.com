@@ -2,6 +2,17 @@ import { Link } from "@tanstack/react-router";
 import { ArrowLeft } from "lucide-react";
 import { motion } from "motion/react";
 import { Button } from "#/components/ui/button";
+import {
+	Dialog,
+	DialogClose,
+	DialogContent,
+	DialogDescription,
+	DialogFooter,
+	DialogHeader,
+	DialogTitle,
+	DialogTrigger,
+} from "#/components/ui/dialog";
+import type { Project } from "#/data/project";
 
 export type OverviewSectionProps = {
 	imageUrl: string;
@@ -13,6 +24,7 @@ export type OverviewSectionProps = {
 	outcome: string;
 	codeUrl: string;
 	liveUrl: string;
+	credential?: Project["credential"];
 };
 
 export function OverviewSection({
@@ -25,6 +37,7 @@ export function OverviewSection({
 	year,
 	codeUrl,
 	liveUrl,
+	credential,
 }: OverviewSectionProps) {
 	return (
 		<div className="flex flex-col md:flex-row min-h-screen">
@@ -76,16 +89,64 @@ export function OverviewSection({
 							<a href={codeUrl}>View Code</a>
 						</Button>
 					</motion.div>
-					<motion.div
-						initial={{ opacity: 0, y: 20 }}
-						whileInView={{ opacity: 1, y: 0 }}
-						transition={{ duration: 0.4, ease: "easeOut" }}
-						viewport={{ once: true }}
-					>
-						<Button variant="secondary" size="xl" asChild>
-							<a href={liveUrl}>View Live Demo</a>
-						</Button>
-					</motion.div>
+
+					{credential ? (
+						<Dialog>
+							<DialogTrigger>
+								<motion.div
+									initial={{ opacity: 0, y: 20 }}
+									whileInView={{ opacity: 1, y: 0 }}
+									transition={{ duration: 0.4, ease: "easeOut" }}
+									viewport={{ once: true }}
+								>
+									<Button variant="secondary" size="xl">
+										View Live Demo
+									</Button>
+								</motion.div>
+							</DialogTrigger>
+							<DialogContent className="sm:max-w-sm">
+								<DialogHeader>
+									<DialogTitle>Demo Credentials</DialogTitle>
+									<DialogDescription>
+										Use these credentials to access the demo application.
+									</DialogDescription>
+								</DialogHeader>
+								<div className="flex flex-col gap-3">
+									<div className="flex flex-col gap-2">
+										<p>{credential.username.label}</p>
+										<p className="bg-neutral-900 p-2 text-neutral-400 rounded-lg">
+											{credential.username.value}
+										</p>
+									</div>
+									<div className="flex flex-col gap-2">
+										<p>{credential.password.label}</p>
+										<p className="bg-neutral-900 p-2 text-neutral-400 rounded-lg">
+											{credential.password.value}
+										</p>
+									</div>
+								</div>
+								<DialogFooter>
+									<DialogClose>
+										<Button variant="outline">Cancel</Button>
+									</DialogClose>
+									<Button asChild>
+										<a href={liveUrl}>Open Live Demo</a>
+									</Button>
+								</DialogFooter>
+							</DialogContent>
+						</Dialog>
+					) : (
+						<motion.div
+							initial={{ opacity: 0, y: 20 }}
+							whileInView={{ opacity: 1, y: 0 }}
+							transition={{ duration: 0.4, ease: "easeOut" }}
+							viewport={{ once: true }}
+						>
+							<Button variant="secondary" size="xl" asChild>
+								<a href={liveUrl}>View Live Demo</a>
+							</Button>
+						</motion.div>
+					)}
 				</div>
 
 				<div className="max-w-lg flex flex-col gap-3 bg-neutral-900 p-8 rounded-lg">

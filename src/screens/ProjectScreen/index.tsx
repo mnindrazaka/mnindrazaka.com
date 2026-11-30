@@ -23,6 +23,7 @@ export function ProjectScreen({ project }: ProjectScreenProps) {
 				year={project.year}
 				codeUrl={project.codeUrl}
 				liveUrl={project.liveUrl}
+				credential={project.credential}
 			/>
 
 			<div className="my-20">

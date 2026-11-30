@@ -1,4 +1,8 @@
+import { NotebookPen } from "lucide-react";
 import { motion, type Variants } from "motion/react";
+import { SectionDescription } from "#/components/SectionDescription";
+import { SectionTag } from "#/components/SectionTag";
+import { SectionTitle } from "#/components/SectionTitle";
 import type { Note } from "#/data/note";
 
 const staggerContainer: Variants = {
@@ -43,35 +47,36 @@ export function NoteSection({ notes }: NoteSectionProps) {
 			<div className="flex flex-col sm:flex-row p-4 gap-12 container">
 				<div className="flex flex-col gap-10 p-4">
 					<div className="flex flex-col justify-center items-start gap-3">
-						<motion.p
+						<motion.div
 							initial={{ opacity: 0, y: 20 }}
 							whileInView={{ opacity: 1, y: 0 }}
 							transition={{ duration: 0.4, ease: "easeOut" }}
 							viewport={{ once: true }}
-							className="text-yellow-500 text-2xl"
+							className="mb-3"
 						>
-							Notes
-						</motion.p>
+							<SectionTag title="Notes" Icon={NotebookPen} />
+						</motion.div>
 
-						<motion.h1
+						<motion.div
 							initial={{ opacity: 0, y: 20 }}
 							whileInView={{ opacity: 1, y: 0 }}
 							transition={{ duration: 0.4, ease: "easeOut" }}
-							className="text-5xl font-bold"
 							viewport={{ once: true }}
 						>
-							My Learning Notes
-						</motion.h1>
-						<motion.p
+							<SectionTitle>My Learning Notes</SectionTitle>
+						</motion.div>
+						<motion.div
 							initial={{ opacity: 0, y: 20 }}
 							whileInView={{ opacity: 1, y: 0 }}
 							transition={{ duration: 0.4, ease: "easeOut" }}
-							className="max-w-xl text-2xl"
+							className="max-w-xl"
 							viewport={{ once: true }}
 						>
-							Short notes on things I learn, problems I solve, and lessons worth
-							remembering along the way
-						</motion.p>
+							<SectionDescription>
+								Short notes on things I learn, problems I solve, and lessons
+								worth remembering along the way
+							</SectionDescription>
+						</motion.div>
 					</div>
 
 					<motion.div
@@ -100,8 +105,8 @@ export function NoteSection({ notes }: NoteSectionProps) {
 										className="rounded-lg mb-5 w-full aspect-video object-cover"
 									/>
 									<h1 className="text-2xl font-bold">{note.title}</h1>
-									<p className="text-gray-300 text-lg">{note.description}</p>
-									<p className="text-md mt-3 text-gray-400">
+									<p className="text-neutral-300 text-lg">{note.description}</p>
+									<p className="text-md mt-3 text-neutral-400">
 										{dateFormatter
 											.format(new Date(note.pubDate))
 											.replace(",", "")}

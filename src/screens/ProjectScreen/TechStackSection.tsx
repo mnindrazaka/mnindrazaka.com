@@ -1,3 +1,4 @@
+import { TechTag } from "#/components/TechTag";
 import type { Project } from "#/data/project";
 
 export type TechStackSection = {
@@ -14,12 +15,7 @@ export function TechStackSection({ techStacks }: TechStackSection) {
 
 			<div className="flex flex-wrap gap-3">
 				{techStacks.map((techStack) => (
-					<p
-						className="bg-neutral-900 text-white rounded-sm px-5 py-2"
-						key={techStack}
-					>
-						{techStack}
-					</p>
+					<TechTag key={techStack} variant={techStack} />
 				))}
 			</div>
 		</div>

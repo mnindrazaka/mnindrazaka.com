@@ -1,5 +1,9 @@
 import { Link } from "@tanstack/react-router";
+import { GalleryVerticalEnd } from "lucide-react";
 import { motion } from "motion/react";
+import { SectionDescription } from "#/components/SectionDescription";
+import { SectionTag } from "#/components/SectionTag";
+import { SectionTitle } from "#/components/SectionTitle";
 import { Badge } from "#/components/ui/badge";
 import { Button } from "#/components/ui/button";
 import type { Project } from "#/data/project";
@@ -14,34 +18,36 @@ export function ProjectSection({ projects }: ProjectSectionProps) {
 			<div className="container">
 				<div className="flex flex-col gap-20">
 					<div className="flex flex-col justify-center items-center gap-3">
-						<motion.p
+						<motion.div
 							initial={{ opacity: 0, y: 20 }}
 							whileInView={{ opacity: 1, y: 0 }}
 							transition={{ duration: 0.4, ease: "easeOut" }}
 							viewport={{ once: true }}
-							className="text-yellow-500 text-2xl"
+							className="mb-3"
 						>
-							Projects
-						</motion.p>
+							<SectionTag title="Projects" Icon={GalleryVerticalEnd} />
+						</motion.div>
 
-						<motion.h1
-							className="text-7xl font-bold text-center"
+						<motion.div
+							className="text-center"
 							initial={{ opacity: 0, y: 20 }}
 							whileInView={{ opacity: 1, y: 0 }}
 							transition={{ duration: 0.4, ease: "easeOut" }}
 							viewport={{ once: true }}
 						>
-							Selected Work
-						</motion.h1>
+							<SectionTitle>Selected Works</SectionTitle>
+						</motion.div>
 						<motion.p
-							className="max-w-md text-2xl text-center"
+							className="max-w-md text-center"
 							initial={{ opacity: 0, y: 20 }}
 							whileInView={{ opacity: 1, y: 0 }}
 							transition={{ duration: 0.4, ease: "easeOut" }}
 							viewport={{ once: true }}
 						>
-							Showcasing my approach to build digital product for solving
-							business problem
+							<SectionDescription>
+								Showcasing my approach to build digital product for solving
+								business problem
+							</SectionDescription>
 						</motion.p>
 					</div>
 
@@ -82,7 +88,7 @@ export function ProjectSection({ projects }: ProjectSectionProps) {
 									{project.title}
 								</motion.h1>
 								<motion.p
-									className="max-w-md text-2xl"
+									className="max-w-md text-2xl text-neutral-300"
 									initial={{ opacity: 0, y: 20 }}
 									whileInView={{ opacity: 1, y: 0 }}
 									transition={{ duration: 0.4, ease: "easeOut" }}

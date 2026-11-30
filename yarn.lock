@@ -242,6 +242,11 @@
   dependencies:
     "@content-collections/integrations" "0.5.0"
 
+"@dev.icons/react@^1.3.0":
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/@dev.icons/react/-/react-1.3.0.tgz#c9b172f5f39bd910fc1a340f7ba43350cc244696"
+  integrity sha512-we6XSgP1NVI5H0uHB4uq49Y/JtFYNAe63UOR9hiO5Td04oHR5DA9N6mFKJx4TfGRl5I+JsQRiuuTM148W1wDUQ==
+
 "@emnapi/core@^1.11.1":
   version "1.11.3"
   resolved "https://registry.yarnpkg.com/@emnapi/core/-/core-1.11.3.tgz#5e95348a42cd1e06f0b9aa380cd74091daa4d520"

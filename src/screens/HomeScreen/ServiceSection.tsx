@@ -1,5 +1,8 @@
-import { AppWindow, Code, CpuAi, Rocket } from "lucide-react";
+import { AppWindow, Code, CpuAi, Laptop, Rocket } from "lucide-react";
 import { motion } from "motion/react";
+import { SectionDescription } from "#/components/SectionDescription";
+import { SectionTag } from "#/components/SectionTag";
+import { SectionTitle } from "#/components/SectionTitle";
 import {
 	Item,
 	ItemContent,
@@ -36,35 +39,36 @@ export function ServiceSection() {
 		<div className="flex justify-center mt-20 bg-neutral-900 py-10">
 			<div className="flex flex-col p-8 gap-12 container">
 				<div className="flex flex-1 flex-col justify-center gap-3">
-					<motion.p
+					<motion.div
 						initial={{ opacity: 0, y: 20 }}
 						whileInView={{ opacity: 1, y: 0 }}
 						transition={{ duration: 0.4, ease: "easeOut" }}
 						viewport={{ once: true }}
-						className="text-yellow-500 text-2xl"
+						className="mb-3"
 					>
-						Services
-					</motion.p>
+						<SectionTag title="Services" Icon={Laptop} />
+					</motion.div>
 
 					<motion.h1
-						className="text-5xl font-bold"
 						initial={{ opacity: 0, y: 20 }}
 						whileInView={{ opacity: 1, y: 0 }}
 						transition={{ duration: 0.4, ease: "easeOut" }}
 						viewport={{ once: true }}
 					>
-						What I Do
+						<SectionTitle>What I Do</SectionTitle>
 					</motion.h1>
-					<motion.p
-						className="max-w-xl text-2xl"
+					<motion.div
+						className="max-w-xl"
 						initial={{ opacity: 0, y: 20 }}
 						whileInView={{ opacity: 1, y: 0 }}
 						transition={{ duration: 0.4, ease: "easeOut" }}
 						viewport={{ once: true }}
 					>
-						I help turn ideas into functional, scalable, and delightful digital
-						experiences.
-					</motion.p>
+						<SectionDescription>
+							I help turn ideas into functional, scalable, and delightful
+							digital experiences.
+						</SectionDescription>
+					</motion.div>
 				</div>
 				<div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
 					{services.map(({ title, description, icon }) => (

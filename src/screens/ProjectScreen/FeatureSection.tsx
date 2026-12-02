@@ -13,7 +13,7 @@ export type FeatureSectionProps = {
 export function FeatureSection({ features }: FeatureSectionProps) {
 	return (
 		<div className="max-w-lg flex flex-col gap-3">
-			<h1 className="font-bold text-3xl">Highlighted Features</h1>
+			<h1 className="font-bold text-2xl md:text-3xl">Highlighted Features</h1>
 			<div className="border"></div>
 			<div className="flex w-full max-w-md flex-col gap-6">
 				{features.map((feature) => (
@@ -23,10 +23,12 @@ export function FeatureSection({ features }: FeatureSectionProps) {
 						className="bg-neutral-900 border-neutral-900"
 					>
 						<ItemContent>
-							<ItemTitle className="text-xl">{feature.title}</ItemTitle>
-							<ItemDescription className="text-lg">
+							<ItemTitle className="text-lg md:text-xl">
+								{feature.title}
+							</ItemTitle>
+							<p className="text-md md:text-lg text-neutral-400">
 								{feature.description}
-							</ItemDescription>
+							</p>
 						</ItemContent>
 					</Item>
 				))}

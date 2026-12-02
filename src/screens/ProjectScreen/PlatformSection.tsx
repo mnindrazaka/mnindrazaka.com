@@ -9,7 +9,7 @@ export function PlatformSection({ platforms }: PlatformSectionProps) {
 	return (
 		<div>
 			<div className="max-w-lg flex flex-col gap-3">
-				<h1 className="font-bold text-3xl">Platforms</h1>
+				<h1 className="font-bold text-2xl md:text-3xl">Platforms</h1>
 				<div className="border mb-5"></div>
 			</div>
 

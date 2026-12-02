@@ -8,7 +8,7 @@ import { Button } from "#/components/ui/button";
 
 export function ContactSection() {
 	return (
-		<div className="flex mt-20 p-8 bg-neutral-900" id="contact">
+		<div className="flex mt-20 p-6 bg-neutral-900" id="contact">
 			<div className="flex flex-col gap-5 border-indigo-500 py-20 container mx-auto">
 				<motion.div
 					initial={{ opacity: 0, y: 20 }}

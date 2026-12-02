@@ -9,7 +9,7 @@ export function ScreenshotSection({ screenshots }: ScreenshotSection) {
 		<div className="flex gap-8 p-8  bg-neutral-900">
 			<div className="flex-1 container mx-auto">
 				<div className="max-w-lg flex flex-col gap-3">
-					<h1 className="font-bold text-3xl">Screenshots</h1>
+					<h1 className="font-bold text-2xl md:text-3xl">Screenshots</h1>
 					<div className="border mb-5"></div>
 				</div>
 
@@ -17,14 +17,14 @@ export function ScreenshotSection({ screenshots }: ScreenshotSection) {
 					{screenshots.map(({ url, caption }) => (
 						<div
 							key={caption}
-							className="flex flex-col gap-2 bg-neutral-800 p-4 rounded-lg"
+							className="flex flex-col items-center gap-5 bg-neutral-800 p-4 rounded-lg"
 						>
 							<img
 								className="rounded-lg w-full max-w-full lg:max-w-xs"
 								src={url}
 								alt={caption}
 							/>
-							<p className="text-lg">{caption}</p>
+							<p className="text-lg text-neutral-300">{caption}</p>
 						</div>
 					))}
 				</div>

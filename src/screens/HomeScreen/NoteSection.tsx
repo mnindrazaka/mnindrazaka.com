@@ -43,9 +43,9 @@ export function NoteSection({ notes }: NoteSectionProps) {
 		hourCycle: "h23",
 	});
 	return (
-		<div className="flex justify-center mt-20">
-			<div className="flex flex-col sm:flex-row p-4 gap-12 container">
-				<div className="flex flex-col gap-10 p-4">
+		<div className="flex justify-center mt-20 p-6">
+			<div className="flex flex-col sm:flex-row gap-12 container">
+				<div className="flex flex-col gap-10">
 					<div className="flex flex-col justify-center items-start gap-3">
 						<motion.div
 							initial={{ opacity: 0, y: 20 }}
@@ -63,7 +63,7 @@ export function NoteSection({ notes }: NoteSectionProps) {
 							transition={{ duration: 0.4, ease: "easeOut" }}
 							viewport={{ once: true }}
 						>
-							<SectionTitle>My Learning Notes</SectionTitle>
+							<SectionTitle>Learning Notes</SectionTitle>
 						</motion.div>
 						<motion.div
 							initial={{ opacity: 0, y: 20 }}

@@ -12,7 +12,7 @@ export type ExperienceSectionProps = {
 
 export function ExperienceSection({ experiences }: ExperienceSectionProps) {
 	return (
-		<div className="flex justify-center mt-20 p-8">
+		<div className="flex justify-center mt-20 p-6">
 			<div className="flex flex-col sm:flex-row gap-12 container">
 				<div className="flex flex-col gap-10">
 					<div className="flex flex-col justify-center items-start gap-3">
@@ -89,7 +89,7 @@ export function ExperienceSection({ experiences }: ExperienceSectionProps) {
 												initial={{ opacity: 0, y: 20 }}
 												whileInView={{ opacity: 1, y: 0 }}
 												transition={{ duration: 0.4, ease: "easeOut" }}
-												className="text-3xl font-bold"
+												className="text-3xl font-bold mb-2"
 												viewport={{ once: true }}
 											>
 												{experience.role}
@@ -108,7 +108,7 @@ export function ExperienceSection({ experiences }: ExperienceSectionProps) {
 												initial={{ opacity: 0, y: 20 }}
 												whileInView={{ opacity: 1, y: 0 }}
 												transition={{ duration: 0.4, ease: "easeOut" }}
-												className="mt-3 text-2xl text-neutral-300 max-w-2xl"
+												className="mt-3 text-lg md:text-xl text-neutral-300 max-w-2xl"
 												viewport={{ once: true }}
 											>
 												{experience.description}

@@ -6,7 +6,7 @@ import { SectionTitle } from "#/components/SectionTitle";
 
 export function AboutSection() {
 	return (
-		<div className="flex justify-center bg-neutral-900 p-8 mt-20">
+		<div className="flex justify-center bg-neutral-900 p-6 mt-20">
 			<div className="flex flex-col sm:flex-row gap-12 container">
 				<div className="flex-1 border border-gray-800 rounded-lg">
 					<motion.img

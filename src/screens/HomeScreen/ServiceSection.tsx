@@ -3,12 +3,7 @@ import { motion } from "motion/react";
 import { SectionDescription } from "#/components/SectionDescription";
 import { SectionTag } from "#/components/SectionTag";
 import { SectionTitle } from "#/components/SectionTitle";
-import {
-	Item,
-	ItemContent,
-	ItemDescription,
-	ItemTitle,
-} from "#/components/ui/item";
+import { Item, ItemContent, ItemTitle } from "#/components/ui/item";
 
 const services = [
 	{
@@ -36,8 +31,8 @@ const services = [
 
 export function ServiceSection() {
 	return (
-		<div className="flex justify-center mt-20 bg-neutral-900 py-10">
-			<div className="flex flex-col p-8 gap-12 container">
+		<div className="flex justify-center mt-20 p-6 bg-neutral-900 py-10">
+			<div className="container flex flex-col gap-12">
 				<div className="flex flex-1 flex-col justify-center gap-3">
 					<motion.div
 						initial={{ opacity: 0, y: 20 }}
@@ -80,9 +75,7 @@ export function ServiceSection() {
 							<ItemContent>
 								{icon}
 								<ItemTitle className="text-2xl">{title}</ItemTitle>
-								<ItemDescription className="text-lg">
-									{description}
-								</ItemDescription>
+								<p className="text-neutral-400 text-lg">{description}</p>
 							</ItemContent>
 						</Item>
 					))}

@@ -4,7 +4,6 @@ import { motion } from "motion/react";
 import { SectionDescription } from "#/components/SectionDescription";
 import { SectionTag } from "#/components/SectionTag";
 import { SectionTitle } from "#/components/SectionTitle";
-import { Badge } from "#/components/ui/badge";
 import { Button } from "#/components/ui/button";
 import type { Project } from "#/data/project";
 
@@ -14,7 +13,7 @@ export type ProjectSectionProps = {
 
 export function ProjectSection({ projects }: ProjectSectionProps) {
 	return (
-		<div className="flex justify-center mt-10 p-8" id="project">
+		<div className="flex justify-center mt-10 p-6" id="project">
 			<div className="container">
 				<div className="flex flex-col gap-20">
 					<div className="flex flex-col justify-center items-center gap-3">
@@ -74,12 +73,12 @@ export function ProjectSection({ projects }: ProjectSectionProps) {
 									whileInView={{ opacity: 1, y: 0 }}
 									transition={{ duration: 0.4, ease: "easeOut" }}
 									viewport={{ once: true }}
-									className="text-2xl text-yellow-500"
+									className="text-xl md:text-2xl text-yellow-500"
 								>
 									{project.year}
 								</motion.p>
 								<motion.h1
-									className="text-4xl md:text-5xl font-bold"
+									className="text-3xl md:text-5xl font-bold"
 									initial={{ opacity: 0, y: 20 }}
 									whileInView={{ opacity: 1, y: 0 }}
 									transition={{ duration: 0.4, ease: "easeOut" }}
@@ -88,7 +87,7 @@ export function ProjectSection({ projects }: ProjectSectionProps) {
 									{project.title}
 								</motion.h1>
 								<motion.p
-									className="max-w-md text-2xl text-neutral-300"
+									className="max-w-md text-lg md:text-2xl text-neutral-300"
 									initial={{ opacity: 0, y: 20 }}
 									whileInView={{ opacity: 1, y: 0 }}
 									transition={{ duration: 0.4, ease: "easeOut" }}
@@ -111,11 +110,6 @@ export function ProjectSection({ projects }: ProjectSectionProps) {
 							</div>
 						</div>
 					))}
-				</div>
-				<div className="flex justify-center mt-8">
-					<Badge variant="outline" className="py-2 px-3 text-2xl">
-						More projects coming soon ...
-					</Badge>
 				</div>
 			</div>
 		</div>

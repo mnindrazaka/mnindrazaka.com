@@ -42,7 +42,7 @@ const projects: Project[] = [
 		slug: "pos",
 		client: "Gatherloop Board Game Cafe",
 		codeUrl: "https://github.com/gatherloop/gatherloop-monorepo",
-		liveUrl: "https://gatherloop-pos-preview.vercel.app",
+		liveUrl: "https://gatherloop-pos-preview.vercel.app/transactions",
 		credential: {
 			username: {
 				label: "Username",
@@ -139,7 +139,7 @@ const projects: Project[] = [
 		slug: "bg-time-tracker",
 		client: "Gatherloop Board Game Cafe",
 		codeUrl: "https://github.com/gatherloop/gatherloop-monorepo",
-		liveUrl: "https://gatherloop-pos-preview.vercel.app",
+		liveUrl: "https://gatherloop-pos-preview.vercel.app/rentals",
 		credential: {
 			username: {
 				label: "Username",
@@ -204,7 +204,7 @@ const projects: Project[] = [
 		slug: "inventory",
 		client: "Gatherloop Board Game Cafe",
 		codeUrl: "https://github.com/gatherloop/gatherloop-monorepo",
-		liveUrl: "https://gatherloop-pos-preview.vercel.app",
+		liveUrl: "https://gatherloop-pos-preview.vercel.app/stock-checks",
 		credential: {
 			username: {
 				label: "Username",

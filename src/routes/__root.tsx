@@ -34,6 +34,15 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 	return (
 		<html lang="en" className="scroll-smooth" suppressHydrationWarning>
 			<head>
+				<script
+					async
+					src="https://www.googletagmanager.com/gtm.js?id=GTM-N745JSDW"
+				></script>
+				<script
+					dangerouslySetInnerHTML={{
+						__html: `window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`,
+					}}
+				/>
 				<script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
 				<HeadContent />
 			</head>

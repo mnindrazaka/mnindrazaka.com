@@ -17,6 +17,20 @@ export type Experience = {
 const experiences: Experience[] = [
 	{
 		id: 1,
+		start: 2024,
+		end: 2026,
+		role: "Fullstack Engineer",
+		company: {
+			name: "Gatherloop",
+			websiteUrl: "https://gatherloop.github.io/",
+			logoUrl: "/experiences/logo-gatherloop.avif",
+		},
+		description:
+			"Built several software solution for board game cafe operational like POS, table ordering, inventory system, and play time tracker",
+		techStacks: ["nextjs", "react", "typescript", "golang", "storybook"],
+	},
+	{
+		id: 2,
 		start: 2025,
 		end: 2026,
 		role: "Fullstack Engineer",
@@ -68,7 +82,20 @@ const experiences: Experience[] = [
 		},
 		description:
 			"Built Kanvas, a no-code platform for creating microsites. Developed a drag-and-drop visual editor using HTML Canvas, enabling users to create campaigns without engineering assistance",
-		techStacks: ["nextjs", "react", "typescript", "nodejs"],
+		techStacks: ["react", "typescript", "nodejs"],
+	},
+	{
+		id: 5,
+		start: 2019,
+		role: "Intern Frontend Engineer",
+		company: {
+			name: "Kata.ai",
+			websiteUrl: "https://kata.ai",
+			logoUrl: "/experiences/logo-kata.avif",
+		},
+		description:
+			"Contributed to the development of Kata.ai Natural Language Studio, a robust and scalable platform for creating and managing natural language processing workflows",
+		techStacks: ["react", "typescript", "nodejs"],
 	},
 ];
 

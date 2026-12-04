@@ -32,7 +32,7 @@ export function ExperienceSection({ experiences }: ExperienceSectionProps) {
 							transition={{ duration: 0.4, ease: "easeOut" }}
 							viewport={{ once: true }}
 						>
-							<SectionTitle>My Work Experiences</SectionTitle>
+							<SectionTitle>My Experiences</SectionTitle>
 						</motion.h1>
 						<motion.div
 							className="max-w-xl"
